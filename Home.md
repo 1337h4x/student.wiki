@@ -1,6 +1,6 @@
 Welcome to the student wiki!  
 
-This is the Official Edison Website and here we talk about the electives that are in this school!
+This is the Official Edison Website and here we talk about the electives and the epic news that are in this school!
 
 # Some Electives that are introduced to this website are:
 * Science Olympiad
