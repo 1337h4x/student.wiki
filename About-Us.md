@@ -3,4 +3,5 @@ We are the
 ## Updates
 
 ###Update 1 
-New S3cr3ts page, Calendar page and basic layout of all normal pages
+New S3cr3ts page, Calendar page and basic layout of all normal pages.
+FiNd h4x 1 US1N "SECRETS" n0tallwh3t1tSEEMS
